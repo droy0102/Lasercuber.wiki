@@ -1,3 +1,1 @@
-Welcome to the Lasercuber wiki!
-
- Lasercuber is a game made by Dwight Jayson D. Mandani where you play as the cube. The cubes are called cuber. You are trying to avoid getting hit by the red lasers, and the green lasers heal you. If you're wondering where the lasers are coming from, they come from other cubers that are fighting police the police are the ones shooting the green laser to heal you and red lasers comes from a gang of criminal who attack the town. Apparently a cuber accidently push you over the cliff, luckily cubers can fly up but they can only fly up they need to push themselves so they can fly in different direction but you have nothing to push on to so you're stuck. You'll most likely and up in the bottom of the cliff and get rescued by the police or someone else because cubers can fly up after they fall too fast, and they can fly forever.
+1
